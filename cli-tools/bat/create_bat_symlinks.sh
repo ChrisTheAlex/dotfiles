@@ -16,3 +16,5 @@ mkdir -p $HOME/.config/bat/themes/
 # Link bat configuration from dotfiles:
 ln -s $DOTFILES/cli-tools/bat/themes/manny_dark.tmTheme $HOME/.config/bat/themes/manny_dark.tmTheme
 
+ln -s ~/personal/github/dotfiles/cli-tools/bat/themes/manny_dark.tmTheme $HOME/.config/bat/themes/manny_dark.tmTheme
+

@@ -24,3 +24,9 @@ ln -s $DOTFILES/shells/zsh/themes/mannydark.zsh-theme $HOME/.oh-my-zsh/custom/th
 ln -s $DOTFILES/shells/zsh/themes/mannydark-downunder.zsh-theme $HOME/.oh-my-zsh/custom/themes/mannydark-downunder.zsh-theme
 ln -s $DOTFILES/shells/zsh/themes/mannydark-oneline.zsh-theme $HOME/.oh-my-zsh/custom/themes/mannydark-oneline.zsh-theme
 
+ln -s ~/personal/github/dotfiles/shells/zsh/.zshrc-macos $HOME/.zshrc
+ln -s ~/personal/github/dotfiles/shells/zsh/.zprofile $HOME/.zprofile
+ln -s ~/personal/github/dotfiles/shells/zsh/themes/mannydark.zsh-theme $HOME/.oh-my-zsh/custom/themes/mannydark.zsh-theme
+ln -s ~/personal/github/dotfiles/shells/zsh/themes/mannydark-downunder.zsh-theme $HOME/.oh-my-zsh/custom/themes/mannydark-downunder.zsh-theme
+ln -s ~/personal/github/dotfiles/shells/zsh/themes/mannydark-oneline.zsh-theme $HOME/.oh-my-zsh/custom/themes/mannydark-oneline.zsh-theme
+

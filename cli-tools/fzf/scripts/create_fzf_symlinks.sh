@@ -12,3 +12,5 @@ rm -rf $HOME/.config/fzf
 
 # Create new fzf directory:
 mkdir -p $HOME/.config/fzf
+
+ln -s ~/personal/github/dotfiles/

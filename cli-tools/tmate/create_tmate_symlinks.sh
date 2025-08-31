@@ -14,3 +14,4 @@ rm -rf $HOME/.config/tmate
 # Symlink tmate configuration from dotfiles:
 ln -s $DOTFILES/cli-tools/tmate/tmate.conf $HOME/.tmate.conf
 
+ln -s ~/personal/github/dotfiles/cli-tools/tmate/tmate.conf $HOME/.tmate.conf

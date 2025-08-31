@@ -16,3 +16,6 @@ mkdir -p $HOME/.config/ghostty
 # Link Ghostty configuration from dotfiles:
 ln -s $DOTFILES/terminal-emulators/ghostty/config $HOME/.config/ghostty/config
 
+
+ln -s ~/personal/github/dotfiles/terminal-emulators/ghostty/config $HOME/.config/ghostty/config
+

@@ -17,3 +17,7 @@ ln -s $DOTFILES/cli-tools/tmux/tmux.conf $HOME/.tmux.conf
 # Make tmux sessionizer script executable:
 chmod +x $DOTFILES/cli-tools/tmux/tmux_sessionizer.sh
 
+ln -s ~/personal/github/dotfiles/cli-tools/tmux/tmux.conf $HOME/.tmux.conf
+chmod +x ~/personal/github/dotfiles/cli-tools/tmux/scripts/tmux_sessionizer.sh
+ln -s ~/personal/github/dotfiles/
+ln -s ~/personal/github/dotfiles/

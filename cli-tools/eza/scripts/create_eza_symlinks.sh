@@ -15,3 +15,6 @@ mkdir -p $HOME/.config/eza
 
 # Link eza theme from dotfiles:
 ln -s $DOTFILES/cli-tools/eza/themes/mannydark.yml $HOME/.config/eza/theme.yml
+
+ln -s ~/personal/github/dotfiles/cli-tools/eza/themes/mannydark.yml $HOME/.config/eza/theme.yml
+

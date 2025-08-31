@@ -9,9 +9,6 @@
 [includeIf "gitdir:~/personal/gitlab/"]
     path = ~/personal/github/dotfiles/git/account-config/personal/gitlab
 
-# Work VdS GitHub:
-[includeIf "gitdir:~/work/vds/github/"]
-    path = ~/personal/github/dotfiles/git/account-config/work/github
 
 
 

@@ -16,3 +16,4 @@ mkdir -p $HOME/.config/lazygit
 # Create symlinks to dotfiles:
 ln -s $DOTFILES/cli-tools/lazygit/config.yml $HOME/.config/lazygit/config.yml
 
+ln -s ~/personal/github/dotfiles/cli-tools/lazygit/config.yml $HOME/.config/lazygit/config.yml

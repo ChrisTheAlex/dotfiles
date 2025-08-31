@@ -15,3 +15,7 @@ rm -rf $HOME/.gitignore
 ln -s $DOTFILES/cli-tools/git/account-config/global $HOME/.gitconfig
 ln -s $DOTFILES/cli-tools/git/gitignore $HOME/.gitignore
 
+
+ln -s ~/personal/github/dotfiles/cli-tools/git/account-config/global $HOME/.gitconfig
+ln -s ~/personal/github/dotfiles/cli-tools/git/gitignore $HOME/.gitignore
+
